@@ -1,4 +1,5 @@
 // 阅读进度追踪脚本 | Reading Progress Tracker
+
 (function() {
   'use strict';
 
