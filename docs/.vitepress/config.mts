@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 
-const baseConfig = '/deep-in-claw/'
+const baseConfig = '/deep-in-openclaw/'
 
 export default defineConfig({
   base: baseConfig,
@@ -56,14 +56,14 @@ export default defineConfig({
               ]
             }
           ],
-          '/cn/build/': [
+          '/cn/advanced/': [
             {
               text: '进阶实践',
               items: [
                 { text: '引言', link: '/cn/advanced/' },
                 { text: '第1章 架构设计', link: '/cn/advanced/architecture' },
                 { text: '第4章 多模型支持', link: '/cn/advanced/models' },
-                { text: '第5章 技能系统', link: '/cn/advanced/skills' }
+                { text: '第5章 技能系统', link: '/cn/advanced/skills' },
                 { text: '第3章 消息网关', link: '/cn/advanced/gateways' },
                 { text: '第2章 自动化任务', link: '/cn/advanced/automation' }              
               ]
